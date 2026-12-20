@@ -48,14 +48,14 @@ const RESOURCES = [
 ];
 
 const GALLERY = [
-  { id: 1, title: 'Main Building', category: 'Campus', icon: '🏛️' },
-  { id: 2, title: 'Central Lawn', category: 'Campus', icon: '🌳' },
-  { id: 3, title: 'Hackathon Finals', category: 'Technical', icon: '🏆' },
-  { id: 4, title: 'Coding Contest', category: 'Technical', icon: '⌨️' },
-  { id: 5, title: 'Annual Fest Drama', category: 'Cultural', icon: '🎭' },
-  { id: 6, title: 'Cultural Night', category: 'Cultural', icon: '💃' },
-  { id: 7, title: 'NSS Camp', category: 'Student Life', icon: '🤝' },
-  { id: 8, title: 'Reading Hall', category: 'Student Life', icon: '📚' },
-  { id: 9, title: 'Electronics Lab', category: 'Labs', icon: '🔌' },
-  { id: 10, title: 'Computer Centre', category: 'Labs', icon: '🖥️' }
+  { id: 1, title: 'Main Building', category: 'Campus', icon: '🏛️', image: "main-building1.webp" },
+  { id: 2, title: 'Central Lawn', category: 'Campus', icon: '🌳', image: "image/.jpg" },
+  { id: 3, title: 'Hackathon Finals', category: 'Technical', icon: '🏆' , image: "image/main-building.jpg"},
+  { id: 4, title: 'Coding Contest', category: 'Technical', icon: '⌨️' , image: "image/main-building.jpg"},
+  { id: 5, title: 'Annual Fest Drama', category: 'Cultural', icon: '🎭' , image: "image/main-building.jpg"},
+  { id: 6, title: 'Cultural Night', category: 'Cultural', icon: '💃' , image: "image/main-building.jpg"},
+  { id: 7, title: 'NSS Camp', category: 'Student Life', icon: '🤝' , image: "image/main-building.jpg"},
+  { id: 8, title: 'Reading Hall', category: 'Student Life', icon: '📚', image: "image/main-building.jpg" },
+  { id: 9, title: 'Electronics Lab', category: 'Labs', icon: '🔌', image: "image/main-building.jpg" },
+  { id: 10, title: 'Computer Centre', category: 'Labs', icon: '🖥️', image: "image/main-building.jpg" }
 ];
