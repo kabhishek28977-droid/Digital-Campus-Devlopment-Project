@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digital Campus: notices, events, study resources and student services for Government Engineering College, Gopalganj.">
+  <title>Student Dashboard | Digital Campus – GEC Gopalganj</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><img src="https://www.bing.com/th/id/OIP.htZK4Av_KISGtlrz-eZXqQHaHa?w=152&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"width=50,hight=50 alt="Digital Campus"></span> Digital Campus</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html" class="active" aria-current="page">Dashboard</a>
+        <a href="notices.html">Notices</a>
+        <a href="events.html">Events</a>
+        <a href="resources.html">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn" type="button" data-action="theme" aria-label="Switch light or dark theme">◐</button>
+      <button class="icon-btn menu-btn" type="button" data-action="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Student dashboard</h1>
+        <p>Your profile, studies and campus services in one place</p>
+      </div>
+    </section>
+    <div class="container dashboard">
+      <aside class="card side-nav" aria-label="Dashboard menu">
+          <button type="button" data-panel="overview">📊 Overview</button>
+          <button type="button" data-panel="materials">📚 Study Materials</button>
+          <button type="button" data-panel="notices">📢 Notices</button>
+          <button type="button" data-panel="events">🎉 Upcoming Events</button>
+          <button type="button" data-panel="calendar">🗓️ Academic Calendar</button>
+          <button type="button" data-panel="services">🛎️ Student Services</button>
+      </aside>
+
+      <div>
+        <section class="panel" id="panel-overview">
+          <div class="dash-grid">
+            <article class="card profile span-2">
+              <div class="avatar" aria-hidden="true">AK</div>
+              <div>
+                <h2>Abhishek Kumar</h2>
+                <dl>
+                  <div><dt>Registration no.</dt><dd>25154149010</dd></div>
+                  <div><dt>Branch</dt><dd>Computer Science &amp; Engineering</dd></div>
+                  <div><dt>Batch</dt><dd>2025–2029</dd></div>
+                  <div><dt>College</dt><dd>Government Engineering College, Gopalganj</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="card">
+              <p class="muted">Current semester</p>
+              <p class="semester">3rd</p>
+              <a class="btn" href="resources.html">Academic resources</a>
+            </article>
+            <article class="card span-2">
+              <h3>Academic progress</h3>
+          <div class="progress-row">
+            <div><span>Computer Networks</span><span>78%</span></div>
+            <div class="bar"><span data-progress="78"></span></div>
+          </div>
+          <div class="progress-row">
+            <div><span>Machine Learning</span><span>64%</span></div>
+            <div class="bar"><span data-progress="64"></span></div>
+          </div>
+          <div class="progress-row">
+            <div><span>Compiler Design</span><span>71%</span></div>
+            <div class="bar"><span data-progress="71"></span></div>
+          </div>
+          <div class="progress-row">
+            <div><span>Cloud Computing</span><span>85%</span></div>
+            <div class="bar"><span data-progress="85"></span></div>
+          </div>
+          <div class="progress-row">
+            <div><span>Project Work</span><span>55%</span></div>
+            <div class="bar"><span data-progress="55"></span></div>
+          </div>
+            </article>
+            <article class="card">
+              <h3>Academic updates</h3>
+              <ul class="simple-list">
+                <li><span>Internal marks published</span><span class="muted">10 Dec</span></li>
+                <li><span>Project review</span><span class="muted">22 Dec</span></li>
+                <li><span>Lab viva</span><span class="muted">8 Jan</span></li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Latest announcements</h3>
+              <ul class="simple-list" id="dash-announcements"></ul>
+            </article>
+            <article class="card">
+              <h3>Upcoming events</h3>
+              <ul class="simple-list" id="dash-events"></ul>
+            </article>
+            <article class="card">
+              <h3>Quick access</h3>
+              <div class="btn-row">
+            <button class="btn btn-outline" type="button" data-panel="materials">📚 Study Materials</button>
+            <button class="btn btn-outline" type="button" data-panel="notices">📢 Notices</button>
+            <button class="btn btn-outline" type="button" data-panel="events">🎉 Upcoming Events</button>
+            <button class="btn btn-outline" type="button" data-panel="calendar">🗓️ Academic Calendar</button>
+            <button class="btn btn-outline" type="button" data-panel="services">🛎️ Student Services</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-materials" hidden>
+          <h2>Study materials</h2>
+          <div class="cards" id="dash-materials"></div>
+          <p style="margin-top:1rem"><a class="btn" href="resources.html">Browse all resources</a></p>
+        </section>
+
+        <section class="panel" id="panel-notices" hidden>
+          <h2>Notices</h2>
+          <div class="cards" id="dash-notices"></div>
+          <p style="margin-top:1rem"><a class="btn" href="notices.html">Open notice board</a></p>
+        </section>
+
+        <section class="panel" id="panel-events" hidden>
+          <h2>Upcoming events</h2>
+          <div class="cards" id="dash-all-events"></div>
+        </section>
+
+        <section class="panel" id="panel-calendar" hidden>
+          <h2>Academic calendar</h2>
+          <article class="card">
+            <ul class="simple-list">
+            <li><span>Exam form fill-up starts</span><span class="muted">5 Jan 2027</span></li>
+            <li><span>TechYug 26 begins</span><span class="muted">16 Jan 2027</span></li>
+            <li><span>End semester exams start</span><span class="muted">10 Feb 2027</span></li>
+            <li><span>Semester 8 begins</span><span class="muted">15 Mar 2027</span></li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="panel" id="panel-services" hidden>
+          <h2>Student services</h2>
+          <div class="cards">
+          <button class="card card-hover" type="button" data-action="service" data-name="Bonafide Certificate"><h3>Bonafide Certificate</h3><span class="muted small">Request online</span></button>
+          <button class="card card-hover" type="button" data-action="service" data-name="Library Card"><h3>Library Card</h3><span class="muted small">Request online</span></button>
+          <button class="card card-hover" type="button" data-action="service" data-name="Scholarship Status"><h3>Scholarship Status</h3><span class="muted small">Request online</span></button>
+          <button class="card card-hover" type="button" data-action="service" data-name="Hostel Allotment"><h3>Hostel Allotment</h3><span class="muted small">Request online</span></button>
+          <button class="card card-hover" type="button" data-action="service" data-name="Fee Receipt"><h3>Fee Receipt</h3><span class="muted small">Request online</span></button>
+          <button class="card card-hover" type="button" data-action="service" data-name="No-dues Form"><h3>No-dues Form</h3><span class="muted small">Request online</span></button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Digital Campus</h3>
+        <p>Government Engineering College, Gopalganj, Bihar. One platform for every campus experience.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="notices.html">Notices</a>
+          <a href="events.html">Events</a>
+          <a href="resources.html">Resources</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3>Reach us</h3>
+        <p>info@gecgopalganj.example<br>+91 98765 43210</p>
+        <p>Address : Sipaya Tola, kuchaikot ,Gopalganj (841501)</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GEC Gopalganj · Built for TechYug '26</p>
+  </footer>
+
+  <button class="btn btn-accent to-top" type="button" data-action="scroll-top" aria-label="Back to top" hidden>↑</button>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-dialog">
+      <button class="btn btn-outline modal-close" type="button" data-action="close-modal">Close</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

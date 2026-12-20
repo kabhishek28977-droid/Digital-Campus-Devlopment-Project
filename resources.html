@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digital Campus: notices, events, study resources and student services for Government Engineering College, Gopalganj.">
+  <title>Academic Resources | Digital Campus – GEC Gopalganj</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><img src="https://www.bing.com/th/id/OIP.htZK4Av_KISGtlrz-eZXqQHaHa?w=152&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"width=50,hight=50 alt="Digital Campus"></span> Digital Campus</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notices.html">Notices</a>
+        <a href="events.html">Events</a>
+        <a href="resources.html" class="active" aria-current="page">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn" type="button" data-action="theme" aria-label="Switch light or dark theme">◐</button>
+      <button class="icon-btn menu-btn" type="button" data-action="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Academic resources</h1>
+        <p>Notes, papers, syllabus and lab material organised by subject</p>
+      </div>
+    </section>
+    <div class="container">
+      <div class="toolbar">
+        <input id="resource-search" type="search" placeholder="Search by subject, code or type" aria-label="Search resources">
+        <select id="resource-type" aria-label="Filter by material type">
+          <option value="all">All materials</option>
+          <option value="Notes">Notes</option>
+          <option value="Previous Year Papers">Previous Year Papers</option>
+          <option value="Syllabus">Syllabus</option>
+          <option value="Important Questions">Important Questions</option>
+          <option value="Lab Resources">Lab Resources</option>
+        </select>
+      </div>
+      <div class="cards" id="resource-list" style="grid-template-columns:1fr"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Digital Campus</h3>
+        <p>Government Engineering College, Gopalganj, Bihar. One platform for every campus experience.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="notices.html">Notices</a>
+          <a href="events.html">Events</a>
+          <a href="resources.html">Resources</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3>Reach us</h3>
+        <p>info@gecgopalganj.example<br>+91 98765 43210</p>
+        <p>Address : Sipaya Tola, kuchaikot ,Gopalganj (841501)</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 GEC Gopalganj · Built for TechYug '26</p>
+  </footer>
+
+  <button class="btn btn-accent to-top" type="button" data-action="scroll-top" aria-label="Back to top" hidden>↑</button>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-dialog">
+      <button class="btn btn-outline modal-close" type="button" data-action="close-modal">Close</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/resources.js"></script>
+</body>
+</html>
